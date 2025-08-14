@@ -1,0 +1,26 @@
+name: wifi_doorbell_flutter
+description: A minimal Flutter app that listens for UDP “bell” packets and plays a looping chime with interactive notification.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.0.0
+  fluttertoast: ^8.0.9
+  connectivity_plus: ^4.0.0
+  wifi_iot: ^0.3.19+2
+  permission_handler: ^12.0.0+1
+  shared_preferences: ^2.0.15
+  flutter_local_notifications: ^19.2.1
+  flutter_local_notifications_linux: ^6.0.0
+
+  url_launcher: ^6.1.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/bell.mp3
